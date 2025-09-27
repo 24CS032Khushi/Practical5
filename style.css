@@ -1,0 +1,86 @@
+.UniInfo {
+    width: 1000px;
+    height: auto;
+    margin: 50px auto;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: darkcyan;
+    color: white;
+    font-weight: bold;
+}
+
+img {
+    width: 150%;
+    height: auto;
+}
+
+.part-1 {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px
+}
+
+.part1-1 {
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+.part1-2 {
+    padding-left: 100px;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    background-color: azure;
+    color: #00408f;
+}
+
+.stuContainer {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+.stu_card {
+    width: 90%;
+    max-width: 950px;
+    margin: 10px auto;
+    padding: 15px;
+    background-color: azure;
+    color: #00408f;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction:column;
+    gap: 5px;
+}
+
+.stu_card h1,
+.stu_card h3 {
+    margin: 5px 0;  
+    line-height: 1.4;
+}
+
+#button{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#next , #prev{
+    width: 85%;
+    height: 30px;
+    font-size: medium;
+    font-weight: bold;
+    color: blueviolet;
+    border: none;
+    border-radius: 5px;
+    margin: 6px auto;
+}
+
+#next:hover , #prev:hover{
+    cursor: pointer;
+    background-color:azure;
+    color: red;
+}
